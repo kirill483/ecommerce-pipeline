@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Airflow
+logs/
+airflow.db/
+airflow.cfg/
+
+# Environment
+.env
+.venv/
+
+# Dataset
+data/*.csv
+data/processed/
+data/*.zip
+
+# IDE
+.vscode/
+.idea/
